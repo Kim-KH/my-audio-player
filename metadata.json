@@ -1,0 +1,5 @@
+{
+  "name": "Android Audio Player",
+  "description": "A feature-rich audio player with file/folder playlist support, remote control simulation, and a battery-saving Learning Mode.",
+  "requestFramePermissions": []
+}
